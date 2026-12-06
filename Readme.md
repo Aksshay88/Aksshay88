@@ -6,7 +6,6 @@
 
 <!--RECENT_ACTIVITY:start-->
 1. ⭐ Starred [devrev/enterprise-bench](https://github.com/devrev/enterprise-bench)<br>
-2. ⭐ Starred [pingdotgg/t3code](https://github.com/pingdotgg/t3code)<br>
 <!--RECENT_ACTIVITY:end-->
 
  ---
