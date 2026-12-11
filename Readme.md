@@ -5,7 +5,6 @@
 ## Recent Activity ⚡
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [devrev/enterprise-bench](https://github.com/devrev/enterprise-bench)<br>
 <!--RECENT_ACTIVITY:end-->
 
  ---
